@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Índex de pràctiques · 1090 – Realització de projectes multimèdia interactius</title>
+  <meta name="description" content="Índex de treballs, exercicis i pràctiques del mòdul 1090 – Realització de projectes multimèdia interactius (ISE1).">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Enllaç per saltar al contingut (accessibilitat amb teclat) -->
+  <a class="skip-link" href="#contingut">Salta al contingut principal</a>
+
+  <!-- ============================================================
+       CAPÇALERA
+       ============================================================ -->
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title">Índex de pràctiques</h1>
+      <p class="site-subtitle">1090 – Realització de projectes multimèdia interactius</p>
+
+      <!-- Dades acadèmiques -->
+      <dl class="meta">
+        <div class="meta_item">
+          <dt>Curs</dt>
+          <dd>ISE1</dd>
+        </div>
+        <div class="meta_item">
+          <dt>Centre</dt>
+          <dd>Institut Tecnològic de Barcelona</dd>
+        </div>
+        <div class="meta_item">
+          <dt>Professor</dt>
+          <dd>Sergio Garrido</dd>
+        </div>
+git remote add origin        <div class="meta_item">
+          <dt>Autor/a</dt>
+          <!-- TODO: escriu aquí el teu nom i cognoms -->
+          <dd>Konstantin Orlov</dd>
+        </div>
+      </dl>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       CONTINGUT PRINCIPAL: una targeta per cada bloc temàtic
+       ============================================================ -->
+  <main id="contingut" class="container">
+    <h2 class="section-title">Ejercicios</h2>
+
+    <div class="cards">
+
+      <!-- ========================================================
+           TARGETA (BLOC TEMÀTIC) — copia des d'<article> fins a
+           </article> per afegir un bloc nou.
+           ======================================================== -->
+      <article class="card" aria-labelledby="bloc-1-titol">
+
+        <!-- Imatge: guarda-la a la carpeta img/ i canvia el nom i l'alt -->
+        <img class="card__img"
+             src="img/bloc-1.jpg"
+             alt="Descripció de la imatge del bloc 1"
+             width="800" height="450" loading="lazy">
+
+        <div class="card__body">
+          <!-- Etiqueta RA o AEA (canvia el text: RA1, RA2, AEA1...) -->
+          <span class="badge">RA1</span>
+
+          <h3 id="bloc-1-titol" class="card__title">Títol del bloc 1</h3>
+          <p class="card__subtitle">Subtítol del bloc 1</p>
+          <p class="card__text">
+            Breu descripció del que es treballa en aquest bloc temàtic.
+          </p>
+
+          <!-- Llista d'enllaços (rutes RELATIVES a carpetes del repositori) -->
+          <ul class="link-list">
+            <li><a href="bloc-1/exercici-01/index.html">Exercici 1</a></li>
+            <li><a href="bloc-1/exemple-01/index.html">Exemple 1</a></li>
+            <li><a href="bloc-1/practica-01/index.html">Pràctica 1</a></li>
+          </ul>
+        </div>
+
+        <!-- Peu de la targeta: un enllaç a cada extrem -->
+        <footer class="card__footer">
+          <!-- TODO: posa l'enllaç als apunts de classe -->
+          <a href="URL-DELS-APUNTS">Apunts de classe</a>
+          <!-- TODO: posa l'URL del teu repositori de GitHub -->
+          <a href="https://github.com/USUARI/REPOSITORI">Repositori GitHub</a>
+        </footer>
+      </article>
+      <!-- ===== FI DE LA TARGETA ===== -->
+
+
+      <article class="card" aria-labelledby="bloc-2-titol">
+        <img class="card__img" src="img/bloc-2.jpg"
+             alt="Descripció de la imatge del bloc 2"
+             width="800" height="450" loading="lazy">
+        <div class="card__body">
+          <span class="badge">RA2</span>
+          <h3 id="bloc-2-titol" class="card__title">Títol del bloc 2</h3>
+          <p class="card__subtitle">Subtítol del bloc 2</p>
+          <p class="card__text">Breu descripció del que es treballa en aquest bloc temàtic.</p>
+          <ul class="link-list">
+            <li><a href="bloc-2/exercici-01/index.html">Exercici 1</a></li>
+            <li><a href="bloc-2/practica-01/index.html">Pràctica 1</a></li>
+          </ul>
+        </div>
+        <footer class="card__footer">
+          <a href="URL-DELS-APUNTS">Apunts de classe</a>
+          <a href="https://github.com/USUARI/REPOSITORI">Repositori GitHub</a>
+        </footer>
+      </article>
+
+
+      <article class="card" aria-labelledby="bloc-3-titol">
+        <img class="card__img" src="img/bloc-3.jpg"
+             alt="Descripció de la imatge del bloc 3"
+             width="800" height="450" loading="lazy">
+        <div class="card__body">
+          <span class="badge">AEA1</span>
+          <h3 id="bloc-3-titol" class="card__title">Títol del bloc 3</h3>
+          <p class="card__subtitle">Subtítol del bloc 3</p>
+          <p class="card__text">Breu descripció del que es treballa en aquest bloc temàtic.</p>
+          <ul class="link-list">
+            <li><a href="bloc-3/practica-01/index.html">Pràctica 1</a></li>
+          </ul>
+        </div>
+        <footer class="card__footer">
+          <a href="URL-DELS-APUNTS">Apunts de classe</a>
+          <a href="https://github.com/USUARI/REPOSITORI">Repositori GitHub</a>
+        </footer>
+      </article>
+
+    </div><!-- /.cards -->
+  </main>
+
+  <!-- ============================================================
+       PEU DE PÀGINA
+       ============================================================ -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <address class="site-footer__block">
+        <strong>Contacte</strong>
+        <!-- TODO: posa el teu correu electrònic -->
+        <a href="mailto:EL-TEU-CORREU@exemple.cat">EL-TEU-CORREU@exemple.cat</a>
+        <!-- TODO: posa el teu perfil de GitHub -->
+        <a href="https://github.com/USUARI">Perfil de GitHub</a>
+      </address>
+
+      <p class="site-footer__block">
+        <strong>Curs acadèmic</strong>
+        2026-2027
+      </p>
+
+      <p class="site-footer__block">
+        <strong>Llicència</strong>
+        <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca">
+          CC BY-NC-SA 4.0
+        </a>
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,250 @@
+/* ==========================================================
+   ÍNDEX DE PRÀCTIQUES — Full d'estils
+   Estructura: 1. Variables · 2. Base · 3. Capçalera ·
+   4. Targetes · 5. Peu · 6. Responsive
+   ========================================================== */
+
+/* ---------- 1. VARIABLES (canvia colors i mides aquí) ---------- */
+:root {
+  /* Blau (color principal) */
+  --blue-900: #0b2a6b;   /* capçalera i peu: text blanc, contrast > 12:1 */
+  --blue-700: #1d4ed8;   /* enllaços sobre blanc: contrast 6.7:1 */
+  --blue-50:  #eff6ff;   /* fons suau */
+
+  /* Taronja (per destacar) */
+  --orange-500: #f59e0b; /* decoració (no per a text sobre blanc) */
+  --orange-100: #ffedd5; /* fons d'etiqueta */
+  --orange-800: #9a3412; /* text sobre taronja clar: contrast 6.9:1 */
+
+  /* Neutres */
+  --white: #ffffff;
+  --text: #1f2937;       /* contrast 14:1 sobre blanc */
+  --text-soft: #4b5563;  /* contrast 7:1 sobre blanc */
+  --border: #dbe3f0;
+
+  /* Forma i ombres */
+  --radius: 16px;
+  --radius-sm: 999px;
+  --shadow: 0 4px 14px rgba(11, 42, 107, 0.08);
+  --shadow-hover: 0 12px 28px rgba(11, 42, 107, 0.16);
+
+  /* Tipografia i espais */
+  --font: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --gap: 1.5rem;
+}
+
+/* ---------- 2. BASE ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--blue-50);
+}
+
+.container {
+  width: min(100% - 2rem, 1200px);
+  margin-inline: auto;
+}
+
+a { color: var(--blue-700); }
+
+/* Focus visible per a navegació amb teclat (WCAG 2.4.7 / 2.4.11) */
+a:focus-visible {
+  outline: 3px solid var(--orange-500);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Enllaç "salta al contingut" */
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  padding: 0.6rem 1rem;
+  background: var(--white);
+  color: var(--blue-900);
+  font-weight: 700;
+  border-radius: 8px;
+  z-index: 10;
+}
+.skip-link:focus { top: 1rem; }
+
+/* ---------- 3. CAPÇALERA ---------- */
+.site-header {
+  background: var(--blue-900);
+  color: var(--white);
+  padding: 3rem 0 2.5rem;
+  border-bottom: 6px solid var(--orange-500);
+}
+
+.site-title {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  line-height: 1.15;
+}
+
+.site-subtitle {
+  margin: 0.5rem 0 1.75rem;
+  font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+  color: #dbeafe;
+}
+
+/* Dades del curs, centre, professor i autor */
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 2.5rem;
+  margin: 0;
+}
+.meta__item { margin: 0; }
+.meta dt {
+  font-size: 0.875rem;
+  color: #bfdbfe;
+}
+.meta dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+/* ---------- 4. TARGETES ---------- */
+.section-title {
+  margin: 2.5rem 0 1.5rem;
+  font-size: 1.75rem;
+  color: var(--blue-900);
+}
+
+/* Graella: 1 columna (mòbil) per defecte */
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--gap);
+  padding-bottom: 3rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover,
+.card:focus-within {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+.card__img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: var(--blue-50); /* es veu si la imatge encara no existeix */
+}
+
+.card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;                    /* empeny el peu cap avall */
+  padding: 1.25rem 1.25rem 1rem;
+}
+
+/* Etiqueta RA / AEA */
+.badge {
+  align-self: flex-start;
+  padding: 0.15rem 0.8rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--orange-800);
+  background: var(--orange-100);
+  border: 1px solid var(--orange-500);
+  border-radius: var(--radius-sm);
+}
+
+.card__title {
+  margin: 0;
+  font-size: 1.3rem;
+  line-height: 1.3;
+  color: var(--blue-900);
+}
+.card__subtitle {
+  margin: 0.25rem 0 0.75rem;
+  font-weight: 600;
+  color: var(--text-soft);
+}
+.card__text { margin: 0 0 1rem; }
+
+/* Llista d'enllaços */
+.link-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--border);
+}
+.link-list li { border-bottom: 1px solid var(--border); }
+.link-list a {
+  display: block;
+  padding: 0.5rem 0.25rem;   /* àrea tàctil còmoda */
+  font-weight: 600;
+  text-decoration: none;
+}
+.link-list a:hover { text-decoration: underline; color: var(--orange-800); }
+
+/* Peu de targeta: un enllaç a cada extrem */
+.card__footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.9rem 1.25rem;
+  background: var(--blue-50);
+  border-top: 1px solid var(--border);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+.card__footer a:hover { color: var(--orange-800); }
+
+/* ---------- 5. PEU DE PÀGINA ---------- */
+.site-footer {
+  background: var(--blue-900);
+  color: var(--white);
+  padding: 2rem 0;
+  border-top: 6px solid var(--orange-500);
+}
+.site-footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1.5rem 2rem;
+}
+.site-footer__block {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  font-style: normal;     /* <address> sense cursiva */
+}
+.site-footer__block strong { color: #fdba74; margin-bottom: 0.25rem; }
+.site-footer a { color: var(--white); }
+
+/* ---------- 6. RESPONSIVE ---------- */
+/* Tauleta: 2 columnes */
+@media (min-width: 640px) {
+  .cards { grid-template-columns: repeat(2, 1fr); }
+}
+/* Ordinador: 3 columnes */
+@media (min-width: 1024px) {
+  .cards { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* Respecta qui prefereix menys moviment */
+@media (prefers-reduced-motion: reduce) {
+  .card { transition: none; }
+  .card:hover, .card:focus-within { transform: none; }
+}
